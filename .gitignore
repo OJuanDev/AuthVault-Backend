@@ -1,0 +1,56 @@
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Environment variables
+.env
+.env.test
+.env.production
+
+# Keys and Secrets
+# It's critical to never commit your private keys!
+*.pem
+*.key
+*.cert
+
+# Debug and Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+.project
+.classpath
+.settings/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Coverage and build folders
+coverage/
+dist/
+build/
+.next/
+.serverless/
+
+# Docker
+.docker/
+# (Optional) keep dockerignore out of it
+# .dockerignore
+
+# Temporary and local data
+.cache/
+.tmp/
+tmp/
+database/
+
+# Local development
+frontend/
+
